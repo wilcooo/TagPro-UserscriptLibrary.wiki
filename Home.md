@@ -126,6 +126,12 @@ Local settings:
 - `forceCanvasRenderer`
 - `disableViewportScaling`
 
+## Enable Rolling Chat
+
+Set this once: `tpul.rollingChat.enabled = true`
+
+*It's not recommended to set it to false again, as this'll disable it for ALL other scripts using rolling-chat.*
+
 ## More
 
 *Typing documentation is boring. Play around with tpul, if you've questions ask me*
