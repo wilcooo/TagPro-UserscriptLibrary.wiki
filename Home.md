@@ -16,6 +16,8 @@ To use this library, include these lines in your userscripts' metadata block:
     // @grant        GM_xmlhttpRequest
     // @connect      koalabeast.com
 
+*In case you want a fixed version, take a look at the [history](https://greasyfork.org/scripts/371240/versions). I'll provide backwards compatibility with updates, so this shouldn't be necessary.*
+
 ## Add a settings panel and button to open it:
 
 `tpul.settings.addSettings( {id, title, fields, icon, tooltipText, buttonText} )`
