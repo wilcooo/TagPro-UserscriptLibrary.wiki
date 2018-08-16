@@ -16,7 +16,7 @@ To use this library, include these lines in your userscripts' metadata block:
     // @grant        GM_xmlhttpRequest
     // @connect      koalabeast.com
 
-*In case you want a fixed version, take a look at the [history](https://greasyfork.org/scripts/371240/versions). I'll provide backwards compatibility with updates, so this shouldn't be necessary.*
+*I'll provide backward compatibility with updates, but in case you want to stick to a fixed version, take a look at the [history](https://greasyfork.org/scripts/371240/versions) to get the links with a `?version=123456` tag.*
 
 ## Add a settings panel and button to open it:
 
