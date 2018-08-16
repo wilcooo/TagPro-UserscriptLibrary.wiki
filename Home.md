@@ -16,7 +16,7 @@ To use this library, include these lines in your userscripts' metadata block:
     // @grant        GM_xmlhttpRequest
     // @connect      koalabeast.com
 
-*I'll provide backward compatibility with updates, but in case you want to stick to a fixed version, take a look at the [history](https://greasyfork.org/scripts/371240/versions) to get the links with a `?version=123456` tag.*
+*Using the `@require` link above will asure consistency in behaviour/looks accross all scripts using TPUL, as it automatically uses the newest version (I'll provide backward compatibility). In case you really want to stick to a fixed version, take a look at the [history](https://greasyfork.org/scripts/371240/versions) to get the version-specific links.*
 
 ## Add a settings panel and button to open it:
 
