@@ -1,5 +1,7 @@
 Welcome to the TagPro-UserscriptLibrary wiki, feel free to contribute to the documentation!
 
+## Intro
+
 With TPUL, you can add buttons to the game (scoreboard, or top of the page depending on the context). Those buttons could open a config window that you can create using GM_config in just a few lines. For an example, look at 'TagPro Respawn Pizzas'.
 
 Other things TPUL can do is reading/writing all players profile settings, info, and stats; showing notification-, warning- and error- slideups; and it comes with the RollingChat built in (mainly to be able to roll while editing a script's options in the config window).
