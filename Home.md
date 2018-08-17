@@ -26,16 +26,13 @@ You can now use all TPUL functionality!
 
 *This adds a button to the scoreboard (when in-game) or at the top of the page.  
 The button will open a settings panel with the settings that you'll provide.
-It is basically a wrapper around GM_config [documentation](https://github.com/sizzlemctwizzle/GM_config/wiki), a powerfull JS plugin that handles most of the saving/retrieving settings and creating the settings panel.*
+It is basically a wrapper around GM_config ([documentation](https://github.com/sizzlemctwizzle/GM_config/wiki)), a powerfull JS plugin that handles most of the saving/retrieving settings and creating the settings panel.*
 
-*Look at the example below, and you'll see it is the same as the example on GM_config, but with a few added tags (title, icon)*
+*Look at the example below, and you'll see it is the same as the example on GM_config's documentation, but with a few added tags (title, icon, tooltipText, buttonText)*
 
-- `onclick` will be called when the button gets clicked.  
-In most cases, you want to provide a function that opens your scripts' settings.
+- `id` - is important. Use a unique ID for every settings panel (although you'll probably just use one).
 
-- `icon` - The image will be scaled to 64×64, so it is optimal to use that size  
-  It is recommended to use an image related to your script instead of a general settings icon.
-  You can use a normal image url, or a base64 encoded image.
+- `icon`, `tooltipText`, and `buttonText` - see "how to add a button" below...
 
 - `return value` - This function returns the GM_config settings object. Use `.get('fieldId')` to retrieve a setting's value. More info in the GM_config documentation.
 
@@ -76,6 +73,10 @@ In most cases, you want to provide a function that opens your scripts' settings.
   It is recommended to use an image related to your script instead of a general settings icon.
   You can use a normal image url, or a base64 encoded image.
 
+- `tooltipText` - By default this is "Configure this script's settings", it'll be shown on the blue tooltip when hovering over the button.
+
+- `buttonText` - This will ONLY be shown when no icon is provided. There isn't much space, I recommend 2-4 characters, but just using an icon is even better.
+
 - `return value` - This function returns the newly created button (which you probably don't need)
 
 **Example**    
@@ -88,7 +89,7 @@ In most cases, you want to provide a function that opens your scripts' settings.
 
 ## Profile settings
 
-*TagPro's own settings, that your can edit on your profile. Play around with the `tpul.profile` object to get an idea of what you can do with it. You can get the player's ID, current settings, reserved name etc.*
+*TagPro's own settings, that you can edit on your profile. Play around with the `tpul.profile` object to get an idea of what you can do with it. You can get the player's ID, current settings, reserved name etc.*
 
 ## Update Profile Settings
 
