@@ -135,4 +135,4 @@ Set this once: `tpul.rollingChat.enabled = true`
 
 ## More
 
-*Typing documentation is boring. Play around with tpul, if you've questions ask me*
+*Typing documentation is boring. There are more things you can do. Play around with tpul, if you've questions ask me*
